@@ -129,7 +129,7 @@ Live portfolio with experience, skills, dashboard sample & contact — designed 
 
 <img src="https://streak-stats.demolab.com/?user=aamin-insights&background=0d1117&border=800020&ring=ff4d8d&fire=ff4d8d&currStreakLabel=ff4d8d&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=9e9e9e" alt="GitHub Streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aamin-insights&theme=react-dark&hide_border=true&area=true" width="100%" alt="Contribution Graph" />
+<!-- contribution heatmap is shown by GitHub below this README -->
 
 </div>
 
